@@ -1,0 +1,32 @@
+Mob Level
+Copyright (c) 2025-2026 facusora01. All Rights Reserved.
+
+Mob Level, including its source code, compiled files, textures and other
+assets, is the property of the author. The source code is published for
+reference only. Being able to read it does not grant any right to use it.
+
+You MAY:
+  - Download the mod from its official pages on Modrinth and CurseForge and
+    use it in your own game or server.
+  - Include it in a modpack, as long as the modpack downloads the mod from
+    Modrinth or CurseForge and does not re-host the file.
+
+You MAY NOT, without prior written permission from the author:
+  - Copy, modify, merge, translate or adapt the source code or assets, in
+    whole or in part.
+  - Redistribute or re-upload the mod, its source code or its assets, in
+    original or modified form, on any website or platform.
+  - Publish forks, ports or other works derived from this code.
+  - Sell the mod or any part of it, or use it for commercial purposes.
+
+Exceptions: files that come from third parties keep their own licenses.
+  - Build files taken from the NeoForge MDK template are covered by the MIT
+    license in TEMPLATE_LICENSE.txt.
+  - The Gradle wrapper (gradlew, gradlew.bat, gradle/wrapper) is covered by
+    the Apache License 2.0.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+To ask for permission, open an issue at https://github.com/facusora01/MobLevel
